@@ -1,0 +1,1 @@
+// Generate quiz tab placeholder
